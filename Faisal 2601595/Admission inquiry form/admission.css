@@ -1,0 +1,116 @@
+.admission {
+  padding: 60px 20px;
+  background: #f1f5f9;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+.admission-inner {
+  max-width: 640px;
+  margin: 0 auto;
+  background: #ffffff;
+  padding: 32px;
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+}
+
+.admission h2 {
+  margin: 0 0 6px;
+  font-size: 2rem;
+  color: #0f172a;
+}
+
+.admission-intro {
+  margin: 0 0 24px;
+  color: #475569;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 18px;
+}
+
+.field label {
+  font-weight: 600;
+  margin-bottom: 6px;
+  color: #1e293b;
+}
+
+.field input,
+.field select,
+.field textarea {
+  padding: 10px 12px;
+  font-size: 1rem;
+  font-family: inherit;
+  border: 1px solid #94a3b8;
+  border-radius: 6px;
+  background: #fff;
+}
+
+.field input:focus,
+.field select:focus,
+.field textarea:focus {
+  outline: 3px solid #bfdbfe;
+  border-color: #2563eb;
+}
+
+.field.invalid input,
+.field.invalid select,
+.field.invalid textarea {
+  border-color: #b91c1c;
+  background: #fef2f2;
+}
+
+.field.valid input,
+.field.valid select,
+.field.valid textarea {
+  border-color: #15803d;
+}
+
+.error {
+  color: #b91c1c;
+  font-size: 0.85rem;
+  min-height: 1.1em;
+  margin-top: 4px;
+}
+
+.submit-btn {
+  width: 100%;
+  padding: 12px;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #fff;
+  background: #1d4ed8;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.submit-btn:hover { background: #1e40af; }
+.submit-btn:focus-visible { outline: 3px solid #bfdbfe; outline-offset: 2px; }
+
+.success {
+  margin-top: 16px;
+  padding: 12px 14px;
+  color: #14532d;
+  background: #dcfce7;
+  border: 1px solid #15803d;
+  border-radius: 6px;
+}
+
+/* ===== Responsive: Tablet ===== */
+@media (max-width: 992px) {
+  .admission { padding: 44px 16px; }
+  .admission-inner { max-width: 560px; padding: 26px; }
+  .admission h2 { font-size: 1.7rem; }
+}
+
+/* ===== Responsive: Mobile ===== */
+@media (max-width: 600px) {
+  .admission { padding: 28px 10px; }
+  .admission-inner { padding: 18px; border-radius: 6px; }
+  .admission h2 { font-size: 1.4rem; }
+  .field input,
+  .field select,
+  .field textarea { font-size: 16px; } /* iPhone zoom se bachne ke liye */
+}
