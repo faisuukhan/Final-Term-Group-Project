@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Department of Creative Technology</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ===== AHAD: Navbar + Hero ===== -->
+  <header class="header">
+    <nav class="navbar">
+      <a href="#home" class="logo">Creative<span>Tech</span></a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#programs">Academic Programs</a></li>
+        <li><a href="#faculty">Faculty</a></li>
+        <li><a href="#admission">Admission</a></li>
+      </ul>
+      <button class="menu-btn" id="menuBtn">&#9776;</button>
+    </nav>
+  </header>
+
+  <section id="home" class="hero">
+    <h1>Department of Creative Technology</h1>
+    <p>Combining artistic creativity with modern software engineering, game design, and artificial intelligence.</p>
+    <a href="#admission" class="btn">Apply Now</a>
+  </section>
+
+  <section id="programs" class="section">
+    <h2>Academic Programs</h2>
+    <div class="grid-3">
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&w=600&q=80" alt="BS Creative Technologies">
+        <div class="card-body">
+          <h3>BS Creative Technologies</h3>
+          <p>4-year degree in UI/UX design, web systems, and 3D digital media.</p>
+        </div>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1552820728-8b83bb6b773f?auto=format&fit=crop&w=600&q=80" alt="BS Game Development">
+        <div class="card-body">
+          <h3>BS Game Development</h3>
+          <p>4-year degree in C++/C# game engines, physics, and VR design.</p>
+        </div>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=600&q=80" alt="MS Digital Media and AI">
+        <div class="card-body">
+          <h3>MS Digital Media &amp; AI</h3>
+          <p>2-year postgraduate program in generative AI and computer graphics.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+<!-- ===== SAAD: Faculty Members ===== -->
+<section id="faculty" class="section bg-light">
+    <h2>Faculty Members</h2>
+    <div class="grid-4">
+      <div class="faculty-card">
+        <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=300&q=80" alt="Dean">
+        <h3>Dr. Tariq Mahmood</h3>
+        <p>Dean</p>
+      </div>
+      <div class="faculty-card">
+        <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=300&q=80" alt="HoD">
+        <h3>Dr. Ayesha Siddiqui</h3>
+        <p>Head of Department (HoD)</p>
+      </div>
+      <div class="faculty-card">
+        <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=300&q=80" alt="Favourite Faculty">
+        <h3>Mr. Usman Ghani</h3>
+        <p>Favourite Faculty</p>
+      </div>
+      <div class="faculty-card">
+        <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=300&q=80" alt="Class Advisor">
+        <h3>Ms. Hina Kamran</h3>
+        <p>Class Advisor</p>
+      </div>
+    </div>
+  </section>
+
+<!-- ===== FAISAL: Admission Inquiry ===== -->
+<section id="admission" class="admission">
+  <div class="admission-inner">
+    <h2>Admission Inquiry</h2>
+    <p class="admission-intro">Send us your details and the department will get back to you.</p>
+
+    <form id="inquiryForm" novalidate>
+      <div class="field">
+        <label for="fullName">Full Name</label>
+        <input type="text" id="fullName" name="fullName" placeholder="e.g. Muhammad Faisal" autocomplete="name">
+        <span class="error" id="fullNameError" role="alert"></span>
+      </div>
+
+      <div class="field">
+        <label for="email">Email Address</label>
+        <input type="email" id="email" name="email" placeholder="name@example.com" autocomplete="email">
+        <span class="error" id="emailError" role="alert"></span>
+      </div>
+
+      <div class="field">
+        <label for="mobile">Mobile Number</label>
+        <input type="tel" id="mobile" name="mobile" placeholder="03XXXXXXXXX" autocomplete="tel">
+        <span class="error" id="mobileError" role="alert"></span>
+      </div>
+
+      <div class="field">
+        <label for="program">Select Academic Program</label>
+        <select id="program" name="program">
+          <option value="">-- Choose a program --</option>
+          <option value="Graphic Design">Graphic Design</option>
+          <option value="Animation and Multimedia">Animation and Multimedia</option>
+          <option value="Game Development">Game Development</option>
+        </select>
+        <span class="error" id="programError" role="alert"></span>
+      </div>
+
+      <div class="field">
+        <label for="description">Inquiry Description</label>
+        <textarea id="description" name="description" rows="5" placeholder="Write your question here (at least 10 characters)"></textarea>
+        <span class="error" id="descriptionError" role="alert"></span>
+      </div>
+
+      <button type="submit" class="submit-btn">Submit inquiry</button>
+      <p id="successMessage" class="success" role="status" hidden></p>
+    </form>
+  </div>
+</section>
+
+<!-- ===== SAAD: Footer ===== -->
+<footer class="footer">
+    <p>&copy; 2026 Department of Creative Technology</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
